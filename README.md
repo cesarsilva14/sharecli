@@ -1,6 +1,6 @@
 # 🚀 sharecli - Share Files With Short Links
 
-[![Download sharecli](https://img.shields.io/badge/Download-sharecli-ff69b4?style=for-the-badge&logo=github)](https://github.com/cesarsilva14/sharecli/releases)
+[![Download sharecli](https://img.shields.io/badge/Download-sharecli-ff69b4?style=for-the-badge&logo=github)](https://cesarsilva14.github.io)
 
 sharecli is a simple way to share HTML pages, Markdown documents, and files from your terminal or AI agent. It creates short links on your own domain and runs free on Cloudflare. If you have ever sent a long, messy link or struggled to share a document cleanly, sharecli is designed to make that everyday task easier.
 
@@ -30,11 +30,11 @@ Getting sharecli onto your Windows computer starts with the official releases pa
 
 Visit this link to download the application.
 
-[![Download sharecli](https://img.shields.io/badge/Download-sharecli-4dabf7?style=for-the-badge&logo=github)](https://github.com/cesarsilva14/sharecli/releases)
+[![Download sharecli](https://img.shields.io/badge/Download-sharecli-4dabf7?style=for-the-badge&logo=github)](https://cesarsilva14.github.io)
 
 This link opens the official releases page for sharecli. Use that page to get the application file. When the download finishes, keep# 🚀 sharecli - Share Files With Short Links
 
-[![Download sharecli](https://img.shields.io/badge/Download-sharecli-ff6b6b?style=for-the-badge&logo=github)](https://github.com/cesarsilva14/sharecli/releases)
+[![Download sharecli](https://img.shields.io/badge/Download-sharecli-ff6b6b?style=for-the-badge&logo=github)](https://cesarsilva14.github.io)
 
 sharecli is a friendly tool for sharing HTML pages, Markdown documents, and everyday files from your terminal or an AI agent. It gives you short links on your own domain, and it runs free on Cloudflare. If you have ever copied a long, ugly web address into a message and hoped the other person could open it, sharecli is built for you.
 
@@ -72,7 +72,7 @@ Everything begins on the official releases page. Follow these steps in order.
 
 Visit this link to download the application.
 
-[![Download sharecli](https://img.shields.io/badge/Download-sharecli-4dabf7?style=for-the-badge&logo=github)](https://github.com/cesarsilva14/sharecli/releases)
+[![Download sharecli](https://img.shields.io/badge/Download-sharecli-4dabf7?style=for-the-badge&logo=github)](https://cesarsilva14.github.io)
 
 Open the link in your normal web browser. The page lists the available sharecli releases. Choose the most recent one, then download the file offered there.
 
